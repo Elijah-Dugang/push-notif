@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "909214220297",
+    "project_id": "push-notif-e0da9",
+    "storage_bucket": "push-notif-e0da9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:909214220297:android:1fc664feae56e7ce7138d8",
+        "android_client_info": {
+          "package_name": "com.example.fcm_test_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4HCXjeUDK6OYEFuVnexPflpU8nyvGODY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
